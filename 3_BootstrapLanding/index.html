@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap 5</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+  <!-- <h1> Flexbox and Alignment utilities</h1> -->
+  <!-- <div class="d-flex justify-content-around align-items-center bg-secondary " style="height: 200px; "> -->
+  <!-- <div class="container d-flex flex-column flex-md-row justify-content-md-center align-items-center bg-secondary " style="height: 300px; ">
+        <div class="p-3 bg-primary text-light order-1">Card 1</div>
+        <div class="p-3 bg-primary text-light order-4">Card 4</div>
+        <div class="p-3 bg-primary text-light order-2">Card 2</div>
+        <div class="p-3 bg-primary text-light order-3">Card 3</div>
+    </div> -->
+
+  <!-- <h1>Accordaion & Collapse</h1> -->
+
+  <!-- <div class="accordion">
+        <div class="accordion-item">
+            <div class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                    <h2> What is bootstrap</h2>
+                </button>
+            </div>
+            <div id="collapseOne" class="accordion-collapse collapse show">
+                <div class="accordion-body">
+                    <strong>
+                        Bootstrap is a CSS framework used to design reponsive website</strong>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <div class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                    <h2> What is css</h2>
+                </button>
+            </div>
+            <div id="collapseTwo" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                    <strong>
+                        Css is a stylling language for website</strong>
+                </div>
+            </div>
+        </div>
+
+
+
+
+    </div> -->
+
+  <!-- <h1>Spinner && Progress</h1> -->
+
+  <!-- <div class="d-flex justify-content-center py-5">
+        <div class="spinner-border text-primary"> </div>
+        <div class="spinner-border text-secondary"> </div>
+        <div class="spinner-border text-danger"> </div>
+    </div>
+
+    <div class="progress">
+        <div 
+        class="progress-bar bg-primary progress-bar-striped progress-bar-animated" 
+        role="progressbar" 
+        aria-valuenow="25" 
+        aria-valuemin="1" 
+        aria-valuemax="100"
+        style="width:25%;"> downloading...</div>
+    </div> -->
+
+  <!-- Toasting -->
+
+  <!-- <h1> Toasts </h1> -->
+  <!-- <button type="button" class="btn btn-primary m-3" id="liveToastBtn"> Show </button>
+    <div class="toast-container position-fixed top-0 end-0">
+        <div role="alert" class="toast" id="liveToast" data-bs-autohide="false">
+            <div class="toast-header">
+                <img src="https://picsum.photos/20" alt="" class="rounded-pill">
+                <strong> Message Recieved </strong>
+                <small> 11 mins ago </small>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                tl has sent a message
+            </div>
+        </div>
+    </div> -->
+
+  <h1>Carousel</h1>
+
+  <div id="carouselExample" class="carousel slide bg-dark text-primary" data-bs-rode="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-intervel="2000">
+        <div class="d-flex justify-content-center">
+          <img src="https://picsum.photos/id/23/200/200" alt="">
+        </div>
+        <div class="carousel-caption">
+          <h6> First Slide </h6>
+          <p>Some Text about the person</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-intervel="2000">
+        <div class="d-flex justify-content-center">
+          <img src="https://picsum.photos/id/22/200/200" alt="">
+        </div>
+        <div class="carousel-caption">
+          <h6> Second Slide </h6>
+          <p>Some Text about the person</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-intervel="2000">
+        <div class=" d-flex justify-content-center">
+          <img src="https://picsum.photos/id/25/200/200" alt="">
+        </div>
+        <div class="carousel-caption">
+          <h6> Third Slide </h6>
+          <p>Some Text about the person</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <script src="https://github.com/twbs/bootstrap/blob/v5.3.8/site/src/assets/partials/snippets.js"></script>
+
+  <script>
+    const toastTrigger = document.getElementById('liveToastBtn')
+    const toastLiveExample = document.getElementById('liveToast')
+
+    if (toastTrigger) {
+      const toastBootstrap = bootstrap.Toast.getOrCreateInstance(toastLiveExample)
+      toastTrigger.addEventListener('click', () => {
+        toastBootstrap.show()
+      })
+    }
+  </script>
+
+</body>
+
+</html>

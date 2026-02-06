@@ -1,0 +1,50 @@
+Two Types of container
+ one is fixed width container
+ full width container
+
+ fixed container is changes size  - container
+ full width container doesn't change size - container-fluid
+
+ container will always contain padding and margin will be added as default
+
+typograhpy - text related
+    we can style like heading tag h1,h2,h3,h4,h5,h6
+    like this <p class="h1.."> </p>
+
+    we can style heading like this also
+    <p class="display-1..6"> </p>
+    difference is the style won't be bold
+
+    colors 
+
+    <p class="text-muted"> The text is muted </p>
+    <p class="bg-primary"> The text is primary </p>
+
+rows and column
+
+    container --> row --> col 
+
+    rows class should only be used inside the container 
+
+Simple Blog Layout
+
+    container --> row --> col 
+
+    if we didn't give col inside the row it will take as horizontal row as default
+
+    div row --> div col --> ul list-inline --> li list-inline-item
+
+padding
+    ps pe px py 
+
+margin
+    ms me px pe
+
+img-fluid rounded 
+card
+
+column for large devices
+
+
+
+

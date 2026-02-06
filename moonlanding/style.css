@@ -1,0 +1,145 @@
+.fs-7 {
+    font-size: 14px;
+}
+
+.fs-8 {
+    font-size: 12px;
+}
+
+
+@media (max-width:420px) {
+    .fs-l {
+        font-size: 12px !important;
+    }
+
+    .fs-h {
+        font-size: 14px !important;
+    }
+
+    .fs-sh {
+        font-size: 12px !important;
+    }
+}
+
+
+
+.slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Moving track */
+.runner {
+    display: flex;
+    width: max-content;
+    animation: scroll 60s linear infinite;
+}
+
+/* Responsive items */
+.pot {
+    width: clamp(70px, 12vw, 140px);
+    height: clamp(70px, 12vw, 140px);
+    object-fit: cover;
+    margin-right: clamp(10px, 2vw, 24px);
+    flex-shrink: 0;
+}
+
+/* Animation */
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+/*  */
+
+.hearder-bg {
+    -webkit-text-fill-color: linear-gradient(270deg, #2fc518, #5919e7, #33b7db);
+    /* animation: gradientShift 3s linear infinite; */
+    background: linear-gradient(270deg, #2fc518, #5919e7, #33b7db);
+    /* background-clip: text; */
+    /* -webkit-background-clip: text; */
+    background-size: 200% auto;
+}
+
+.bg-icon {
+    background-color: #5919e7;
+}
+
+/* banner */
+.banner_container {
+    grid-gap: 20px;
+    align-items: center;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 70% 30%;
+    padding: 40px;
+    position: relative;
+    width: 100%;
+}
+
+.banner_image img {
+    height: 270px;
+    object-fit: contain;
+    width: 380px;
+}
+
+/* image overlay */
+
+.containertt {
+    position: relative;
+    width: fit-content;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    border-radius: 20px;
+    border: 2px solid transparent;
+    padding: 0px ;
+
+}
+
+.overlay-image {
+    position: absolute;
+    top: 10%;
+    left: 25px;
+    right: 25px;
+    width: 95%;
+    height: 90%;
+    /* z-index: -1; */
+    /* opacity: 0.5; */
+    font-weight: bolder;
+    font-size: 14px;
+    color: white !important;
+}
+
+.overlay-text {
+    /* position: relative;
+    padding: 20px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 75px !important;
+    height: 75px !important; */
+
+
+
+    object-fit: contain;
+    position: relative;
+    padding: 20px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100% !important;
+    height: 200px !important;
+}
+
+.faqAns {
+    -webkit-text-fill-color: linear-gradient(270deg, #2fc518, #5919e7, #33b7db);
+    background: linear-gradient(270deg, #2fc518, #5919e7, #33b7db);
+    background-size: 200% auto;
+}

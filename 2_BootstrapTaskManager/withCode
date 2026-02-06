@@ -1,0 +1,7 @@
+<div class="mb-3">
+  <label for="taskName"> Task Name </label>
+  <input id="taskName" type="text" placeholder="Enter Task Name" />
+</div>
+
+<button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#addTaskModal" type="button"> Add Task </button>
+<div class="modal" id="addTaskModal"></div>
